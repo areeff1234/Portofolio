@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nur Arif — Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cabinet+Grotesk:wght@400;500;700;800&family=Instrument+Mono:wght@400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="pl-logo">N . R</div>
+        <div class="pl-bar-wrap">
+            <div class="pl-bar" id="pl-bar"></div>
+        </div>
+        <div class="pl-num" id="pl-num">0%</div>
+    </div>
+
+    <!-- Scroll progress -->
+    <div id="progress-bar"></div>
+
+    <!-- Grain -->
+    <div class="grain"></div>
+
+    <!-- Cursor -->
+    <div id="c-dot"></div>
+    <div id="c-ring"></div>
+    <div id="c-h"></div>
+    <div id="c-v"></div>
+
+    <!-- ══════════════ NAV ══════════════ -->
+    <nav>
+        <a href="#hero" class="nav-logo">N . R</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Work</a>
+            <a href="#testimonials">Clients</a>
+            <a href="#blog">Writing</a>
+        </div>
+        <div class="nav-right">
+            <div class="theme-btn" id="theme-btn"></div>
+            <a href="#contact" class="nav-cta">Hire Me</a>
+        </div>
+    </nav>
+
+    <!-- ══════════════ HERO ══════════════ -->
+    <section id="hero">
+        <canvas id="particle-canvas" class="hero-canvas"></canvas>
+        <div class="hero-body">
+            <div class="hero-left">
+                <div class="hero-eyebrow">
+                    <div class="eyebrow-line"></div>
+                    <span class="eyebrow-text">Full-Stack Developer · Banyumas 🇮🇩</span>
+                </div>
+                <h1 class="hero-name">
+                    <span class="hn-first">Nur</span>
+                    <span class="hn-last">Arif.</span>
+                </h1>
+                <div class="hero-typed-wrap">
+                    <span class="typed-prefix">~/$ &nbsp;</span>
+                    <span class="typed-out" id="typed-el"></span><span class="typed-cur"></span>
+                </div>
+                <p class="hero-desc">
+                    Saya membangun produk digital yang <strong>presisi, cepat, dan berkesan</strong> — dari antarmuka
+                    yang elegan hingga sistem backend yang kokoh dan skalabel.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn-gold"><span>Lihat Karya</span></a>
+                    <a href="#contact" class="btn-line">Mulai Proyek →</a>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="portrait-frame">
+                    <div class="portrait-img">
+                        <div class="portrait-bg">👨‍💻</div>
+                    </div>
+                    <div class="portrait-border"></div>
+                    <div class="portrait-label">
+                        <div class="pl-status"><span class="pl-dot"></span>Open to Work</div>
+                        <div class="pl-year">Since 2022</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bar">
+            <div class="hb-item">
+                <div class="hb-num">30+</div>
+                <div class="hb-label">Projects Selesai</div>
+            </div>
+            <div class="hb-item">
+                <div class="hb-num">3+</div>
+                <div class="hb-label">Tahun Pengalaman</div>
+            </div>
+            <div class="hb-item">
+                <div class="hb-num">15+</div>
+                <div class="hb-label">Klien Puas</div>
+            </div>
+            <div class="hb-item">
+                <div class="hb-num">99.9%</div>
+                <div class="hb-label">Uptime Rate</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ ABOUT ══════════════ -->
+    <section id="about" class="sec-bg">
+        <div class="sec">
+            <div class="sec-tag reveal">
+                <div class="sec-tag-line"></div><span class="sec-tag-txt">01 — About</span>
+            </div>
+            <h2 class="sec-h reveal rd1">Crafting <em>code</em><br>as an <strong>art form</strong></h2>
+            <div class="about-grid">
+                <div class="about-txt reveal rd1">
+                    <p>Hei! Saya seorang <strong>Full-Stack Developer</strong> yang percaya bahwa teknologi yang hebat
+                        harus terasa intuitif dan tak terlihat — bekerja diam-diam di balik layar sementara pengguna
+                        menikmati pengalaman yang luar biasa.</p>
+                    <p>Dengan lebih dari <strong>3 tahun pengalaman</strong>, saya telah membangun platform e-commerce
+                        berskala besar, aplikasi AI, dan sistem analitik untuk klien dari berbagai industri. Setiap
+                        proyek diperlakukan seperti sebuah karya — dengan perhatian penuh pada setiap detail.</p>
+                    <div class="about-quote">
+                        "Kode terbaik adalah yang <strong>tidak terlihat</strong> — berjalan mulus, elegan, dan
+                        memberikan pengalaman yang tak terlupakan."
+                    </div>
+                    <p>Di luar pekerjaan, saya aktif berkontribusi ke open-source, menulis artikel teknis, dan sesekali
+                        berbicara di developer meetup Jakarta.</p>
+                </div>
+                <div class="reveal rd2">
+                    <div class="info-card">
+                        <div class="info-card-header">
+                            <div class="ic-dot" style="background:#ff5f57"></div>
+                            <div class="ic-dot" style="background:#febc2e"></div>
+                            <div class="ic-dot" style="background:#28c840"></div>
+                            <div class="ic-title">profile.json</div>
+                        </div>
+                        <div class="info-row"><span class="info-key">Nama</span><span class="info-val">Rizky
+                                Pratama</span></div>
+                        <div class="info-row"><span class="info-key">Role</span><span class="info-val">Full-Stack
+                                Dev</span></div>
+                        <div class="info-row"><span class="info-key">Lokasi</span><span class="info-val">Jakarta, ID
+                                🇮🇩</span></div>
+                        <div class="info-row"><span class="info-key">Status</span><span class="info-val gold">Open to
+                                Work ✦</span></div>
+                        <div class="info-row"><span class="info-key">Bahasa</span><span class="info-val">Indonesia ·
+                                English</span></div>
+                        <div class="info-row"><span class="info-key">Email</span><span
+                                class="info-val">n.arif5181@gmail.com</span></div>
+                    </div>
+                    <div class="stat-grid">
+                        <div class="stat-cell">
+                            <div class="sc-n">30+</div>
+                            <div class="sc-l">Projects</div>
+                        </div>
+                        <div class="stat-cell">
+                            <div class="sc-n">3+</div>
+                            <div class="sc-l">Years</div>
+                        </div>
+                        <div class="stat-cell">
+                            <div class="sc-n">15+</div>
+                            <div class="sc-l">Clients</div>
+                        </div>
+                        <div class="stat-cell">
+                            <div class="sc-n">∞</div>
+                            <div class="sc-l">Coffee ☕</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ SKILLS ══════════════ -->
+    <section id="skills">
+        <div class="sec">
+            <div class="sec-tag reveal">
+                <div class="sec-tag-line"></div><span class="sec-tag-txt">02 — Skills</span>
+            </div>
+            <h2 class="sec-h reveal rd1">Technical <em>expertise</em><br>& <strong>capabilities</strong></h2>
+            <div class="skills-list reveal rd2">
+                <div class="sk-row">
+                    <div class="sk-num">01</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Frontend Development</div>
+                        <div class="sk-sub">UI · Interaction · Performance</div>
+                    </div>
+                    <div class="sk-tags-area">
+                        <span class="sk-pill">React</span><span class="sk-pill">Next.js</span><span
+                            class="sk-pill">TypeScript</span><span class="sk-pill">Tailwind CSS</span><span
+                            class="sk-pill">Framer Motion</span>
+                    </div>
+                    <div class="sk-pct-area">
+                        <div class="sk-pct-num">90%</div>
+                        <div class="sk-pct-bar">
+                            <div class="sk-pct-fill" style="width:90%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sk-row">
+                    <div class="sk-num">02</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Backend Development</div>
+                        <div class="sk-sub">API · Architecture · Scale</div>
+                    </div>
+                    <div class="sk-tags-area">
+                        <span class="sk-pill">Node.js</span><span class="sk-pill">Express</span><span
+                            class="sk-pill">Python</span><span class="sk-pill">FastAPI</span><span
+                            class="sk-pill">GraphQL</span>
+                    </div>
+                    <div class="sk-pct-area">
+                        <div class="sk-pct-num">85%</div>
+                        <div class="sk-pct-bar">
+                            <div class="sk-pct-fill" style="width:85%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sk-row">
+                    <div class="sk-num">03</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Database & Storage</div>
+                        <div class="sk-sub">SQL · NoSQL · Caching</div>
+                    </div>
+                    <div class="sk-tags-area">
+                        <span class="sk-pill">PostgreSQL</span><span class="sk-pill">MongoDB</span><span
+                            class="sk-pill">Redis</span><span class="sk-pill">Prisma</span>
+                    </div>
+                    <div class="sk-pct-area">
+                        <div class="sk-pct-num">82%</div>
+                        <div class="sk-pct-bar">
+                            <div class="sk-pct-fill" style="width:82%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sk-row">
+                    <div class="sk-num">04</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Cloud & DevOps</div>
+                        <div class="sk-sub">Deploy · Monitor · Automate</div>
+                    </div>
+                    <div class="sk-tags-area">
+                        <span class="sk-pill">AWS</span><span class="sk-pill">Docker</span><span
+                            class="sk-pill">Kubernetes</span><span class="sk-pill">CI/CD</span><span
+                            class="sk-pill">Terraform</span>
+                    </div>
+                    <div class="sk-pct-area">
+                        <div class="sk-pct-num">75%</div>
+                        <div class="sk-pct-bar">
+                            <div class="sk-pct-fill" style="width:75%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sk-row">
+                    <div class="sk-num">05</div>
+                    <div class="sk-info">
+                        <div class="sk-name">Mobile Development</div>
+                        <div class="sk-sub">iOS · Android · Cross-platform</div>
+                    </div>
+                    <div class="sk-tags-area">
+                        <span class="sk-pill">React Native</span><span class="sk-pill">Expo</span><span
+                            class="sk-pill">Flutter</span>
+                    </div>
+                    <div class="sk-pct-area">
+                        <div class="sk-pct-num">70%</div>
+                        <div class="sk-pct-bar">
+                            <div class="sk-pct-fill" style="width:70%"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="sk-row">
+                    <div class="sk-num">06</div>
+                    <div class="sk-info">
+                        <div class="sk-name">AI & Machine Learning</div>
+                        <div class="sk-sub">LLM · Integration · Automation</div>
+                    </div>
+                    <div class="sk-tags-area">
+                        <span class="sk-pill">OpenAI API</span><span class="sk-pill">LangChain</span><span
+                            class="sk-pill">HuggingFace</span><span class="sk-pill">TensorFlow</span>
+                    </div>
+                    <div class="sk-pct-area">
+                        <div class="sk-pct-num">68%</div>
+                        <div class="sk-pct-bar">
+                            <div class="sk-pct-fill" style="width:68%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ PROJECTS ══════════════ -->
+    <section id="projects" class="sec-bg">
+        <div class="sec">
+            <div class="sec-tag reveal">
+                <div class="sec-tag-line"></div><span class="sec-tag-txt">03 — Selected Work</span>
+            </div>
+            <h2 class="sec-h reveal rd1">Projects that<br><em>define</em> the <strong>standard</strong></h2>
+
+            <div class="proj-featured reveal rd2">
+                <div class="pf-visual pv-1">
+                    <div class="pf-grid-pattern"></div>
+                    <div class="pf-visual-inner">🛒</div>
+                </div>
+                <div class="pf-body">
+                    <div class="pf-number">01 — Featured Project</div>
+                    <div class="pf-title">ShopEase<br>E-Commerce Platform</div>
+                    <div class="pf-desc">Platform e-commerce full-featured dengan payment gateway terintegrasi,
+                        manajemen inventori real-time, dan dashboard analytics. Melayani 10.000+ pengguna aktif per
+                        bulan dengan uptime 99.9% dan waktu load &lt;1 detik.</div>
+                    <div class="pf-stack">
+                        <span class="pst">React</span><span class="pst">Node.js</span><span
+                            class="pst">PostgreSQL</span><span class="pst">Redis</span><span class="pst">AWS</span><span
+                            class="pst">Stripe</span>
+                    </div>
+                    <div class="pf-links">
+                        <a href="#" class="pl-a">Live Demo ↗</a>
+                        <a href="#" class="pl-b">GitHub →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="proj-grid-3 reveal rd1">
+                <div class="pg3-card">
+                    <div class="pg3-icon">🤖</div>
+                    <div class="pg3-num">02</div>
+                    <div class="pg3-title">AiChat Assistant</div>
+                    <div class="pg3-desc">Aplikasi chat AI dengan multi-model LLM support, file upload, dan riwayat
+                        percakapan persisten.</div>
+                    <div class="pg3-stack"><span class="pst">Next.js</span><span class="pst">TypeScript</span><span
+                            class="pst">OpenAI</span></div>
+                    <div class="pg3-links">
+                        <a href="#" class="pgl pgl-a">Demo ↗</a>
+                        <a href="#" class="pgl pgl-b">GitHub</a>
+                    </div>
+                </div>
+                <div class="pg3-card">
+                    <div class="pg3-icon">📊</div>
+                    <div class="pg3-num">03</div>
+                    <div class="pg3-title">DataViz Analytics</div>
+                    <div class="pg3-desc">Dashboard analitik interaktif dengan visualisasi data real-time untuk
+                        monitoring KPI bisnis skala enterprise.</div>
+                    <div class="pg3-stack"><span class="pst">React</span><span class="pst">D3.js</span><span
+                            class="pst">Python</span></div>
+                    <div class="pg3-links">
+                        <a href="#" class="pgl pgl-a">Demo ↗</a>
+                        <a href="#" class="pgl pgl-b">GitHub</a>
+                    </div>
+                </div>
+                <div class="pg3-card">
+                    <div class="pg3-icon">📱</div>
+                    <div class="pg3-num">04</div>
+                    <div class="pg3-title">TrackIt — Habit App</div>
+                    <div class="pg3-desc">Aplikasi mobile tracking kebiasaan harian dengan reminder cerdas dan progress
+                        visualization yang intuitif.</div>
+                    <div class="pg3-stack"><span class="pst">React Native</span><span class="pst">Expo</span><span
+                            class="pst">Firebase</span></div>
+                    <div class="pg3-links">
+                        <a href="#" class="pgl pgl-a">App Store ↗</a>
+                        <a href="#" class="pgl pgl-b">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ TESTIMONIALS ══════════════ -->
+    <section id="testimonials">
+        <div class="sec">
+            <div class="sec-tag reveal">
+                <div class="sec-tag-line"></div><span class="sec-tag-txt">04 — Testimonials</span>
+            </div>
+            <h2 class="sec-h reveal rd1">Words from<br><em>clients</em> who <strong>trust</strong></h2>
+            <div class="testi-wrap">
+                <div class="testi-item reveal rd1">
+                    <div class="ti-mark">"</div>
+                    <div class="ti-stars">★ ★ ★ ★ ★</div>
+                    <div class="ti-text">Arif benar-benar luar biasa. Bukan hanya menulis kode yang diminta, tapi juga
+                        memberikan saran yang sangat valuable tentang UX dan performa. Hasilnya jauh melampaui
+                        ekspektasi kami.</div>
+                    <div class="ti-author">
+                        <div class="ti-ava">👩‍💼</div>
+                        <div>
+                            <div class="ti-name">Sarah Wijaya</div>
+                            <div class="ti-role">CTO @ StartupKita</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-item reveal rd2">
+                    <div class="ti-mark">"</div>
+                    <div class="ti-stars">★ ★ ★ ★ ★</div>
+                    <div class="ti-text">Salah satu developer terbaik yang pernah saya ajak kerja sama. Komunikasi
+                        excellent, deadline selalu terpenuhi, dan kualitas kodenya sangat bersih dan mudah di-maintain.
+                    </div>
+                    <div class="ti-author">
+                        <div class="ti-ava">👨‍💻</div>
+                        <div>
+                            <div class="ti-name">Budi Santoso</div>
+                            <div class="ti-role">Product Manager @ TechCorp</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testi-item reveal rd3">
+                    <div class="ti-mark">"</div>
+                    <div class="ti-stars">★ ★ ★ ★ ★</div>
+                    <div class="ti-text">Platform e-commerce yang Arif bangun sangat stabil dan skalabel. Traffic kami
+                        naik 300% dan sistem tidak pernah down. Will definitely work together again!</div>
+                    <div class="ti-author">
+                        <div class="ti-ava">👩‍🚀</div>
+                        <div>
+                            <div class="ti-name">Diana Putri</div>
+                            <div class="ti-role">Founder @ TokoBaru</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ BLOG ══════════════ -->
+    <section id="blog" class="sec-bg">
+        <div class="sec">
+            <div class="sec-tag reveal">
+                <div class="sec-tag-line"></div><span class="sec-tag-txt">05 — Writing</span>
+            </div>
+            <h2 class="sec-h reveal rd1">Thoughts on<br><em>code,</em> <strong>design</strong> & beyond</h2>
+            <div class="blog-list reveal rd2">
+                <a href="#" class="blog-row">
+                    <div class="br-idx">01</div>
+                    <div class="br-body">
+                        <div class="br-tag">React · Performance</div>
+                        <div class="br-title">Optimasi Performa React: Dari 3s ke 0.8s Load Time</div>
+                        <div class="br-desc">Teknik-teknik konkret yang saya gunakan untuk memangkas waktu loading
+                            aplikasi React secara drastis di produksi.</div>
+                    </div>
+                    <div class="br-meta">
+                        <div class="br-date">Mar 2025</div>
+                        <div class="br-read">5 min read</div>
+                        <div class="br-arr">→</div>
+                    </div>
+                </a>
+                <a href="#" class="blog-row">
+                    <div class="br-idx">02</div>
+                    <div class="br-body">
+                        <div class="br-tag">Architecture · Backend</div>
+                        <div class="br-title">Membangun Microservices yang Tidak Menyakitkan</div>
+                        <div class="br-desc">Panduan praktis transisi dari monolith ke microservices tanpa mengorbankan
+                            developer experience dan maintainability.</div>
+                    </div>
+                    <div class="br-meta">
+                        <div class="br-date">Feb 2025</div>
+                        <div class="br-read">8 min read</div>
+                        <div class="br-arr">→</div>
+                    </div>
+                </a>
+                <a href="#" class="blog-row">
+                    <div class="br-idx">03</div>
+                    <div class="br-body">
+                        <div class="br-tag">AI · Integration</div>
+                        <div class="br-title">Integrasi LLM ke Aplikasi Web: Panduan Lengkap 2025</div>
+                        <div class="br-desc">Dari OpenAI API hingga self-hosted models — cara terbaik mengintegrasikan
+                            AI ke dalam produk web Anda secara efisien.</div>
+                    </div>
+                    <div class="br-meta">
+                        <div class="br-date">Jan 2025</div>
+                        <div class="br-read">10 min read</div>
+                        <div class="br-arr">→</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section id="contact">
+        <div class="sec">
+            <div class="sec-tag reveal">
+                <div class="sec-tag-line"></div><span class="sec-tag-txt">06 — Contact</span>
+            </div>
+            <h2 class="sec-h reveal rd1">Let's build<br>something <em>exceptional</em></h2>
+            <div class="contact-inner">
+                <div class="ci-left reveal rd1">
+                    <p class="ci-sub">Punya visi untuk produk digital yang luar biasa? Saya siap membantu mewujudkannya.
+                        Tersedia untuk proyek freelance, kolaborasi jangka panjang, dan full-time opportunities.</p>
+                    <div class="ci-links">
+                        <a href="mailto:rizky@email.com" class="ci-link">
+                            <div class="ci-link-left">
+                                <span class="ci-icon">✉️</span>
+                                <div>
+                                    <div class="ci-label">Email</div>
+                                    <div class="ci-val">n.arif5181@gmail.com</div>
+                                </div>
+                            </div>
+                            <span class="ci-arr">→</span>
+                        </a>
+                        <a href="#" class="ci-link">
+                            <div class="ci-link-left">
+                                <span class="ci-icon">🐙</span>
+                                <div>
+                                    <div class="ci-label">GitHub</div>
+                                    <div class="ci-val">github.com/areeff_08</div>
+                                </div>
+                            </div>
+                            <span class="ci-arr">→</span>
+                        </a>
+                        <a href="#" class="ci-link">
+                            <div class="ci-link-left">
+                                <span class="ci-icon">💼</span>
+                                <div>
+                                    <div class="ci-label">LinkedIn</div>
+                                    <div class="ci-val">linkedin.com/in/Nur Arif</div>
+                                </div>
+                            </div>
+                            <span class="ci-arr">→</span>
+                        </a>
+                        <a href="#" class="ci-link">
+                            <div class="ci-link-left">
+                                <span class="ci-icon">🐦</span>
+                                <div>
+                                    <div class="ci-label">Twitter / X</div>
+                                    <div class="ci-val">@nurarif_</div>
+                                </div>
+                            </div>
+                            <span class="ci-arr">→</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="ci-right reveal rd2">
+                    <div class="ci-form">
+                        <div class="cf-header">
+                            <div class="cf-dot" style="background:#ff5f57"></div>
+                            <div class="cf-dot" style="background:#febc2e"></div>
+                            <div class="cf-dot" style="background:#28c840"></div>
+                            <div class="cf-title">send_message.sh</div>
+                        </div>
+                        <div class="cf-body">
+                            <div class="cf-field"><label>Nama</label><input type="text" placeholder="John Doe"></div>
+                            <div class="cf-field"><label>Email</label><input type="email"
+                                    placeholder="john@company.com"></div>
+                            <div class="cf-field"><label>Pesan</label><textarea
+                                    placeholder="Ceritakan project impianmu..."></textarea></div>
+                            <button class="cf-submit">Kirim Pesan ↗</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════ FOOTER ══════════════ -->
+    <footer>
+        <div class="footer-logo">N · A</div>
+        <div class="footer-copy">© 2025 Nur Arif — Crafted with precision</div>
+        <div class="footer-links">
+            <a href="#hero">Top ↑</a>
+            <a href="#projects">Work</a>
+            <a href="#blog">Writing</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
